@@ -1,0 +1,82 @@
+body{
+   
+
+       background-image: url("img/8.png");
+       background-repeat: no-repeat;
+       background-size: cover;
+}
+
+div#contenedorColumnas div[name="columna"]{
+    border:solid black 2px;
+   height: 100vh;
+
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#form1{
+    border:solid white 1px;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+div#btnsFormLogin button[name="btnFormCerrar"]{
+
+
+     border: solid white 2px;
+color:white;
+     background-color: transparent;
+}
+
+div#btnsFormLogin button[name="btnForm"]{
+
+    border: solid white 2px;
+  color:white;
+    background-color: transparent;
+}
+
+form#form1 span{
+    color:white;
+
+    font-style: bold;
+}
+
+div#mensajeRegistrate{
+    border: solid steelblue 2px;
+}
+
+div#carouselExampleIndicators{
+    border:solid white 2px;
+    
+ height: 100vh;
+}
+
+.carousel-inner{
+
+    height: 99%;
+    padding: 2px;
+   
+   
+}
+
+ div.carousel-item{
+ border:solid white 0.5px;
+height:90%;
+margin-top:8px;
+
+}  
+
+
+
+.carousel-item img {
+
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+}
