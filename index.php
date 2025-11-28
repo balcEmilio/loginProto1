@@ -10,6 +10,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <link href="./estilo.css" rel="stylesheet"></link>
+
+    <script src="./index.js" defer></script>
     <title>Ingrese a su cuenta</title>
 </head>
 <body>
@@ -64,7 +66,7 @@
   
 
 
-    <form id="form1"action="" class="col-12 gap-3">
+    <form id="form1" class="col-12 gap-3">
 
             <!-- <label for=""> Bienvenido...Ingrese sus credenciales o cree una cuenta</label> -->
             <span> Bienvenido.</span>
@@ -72,23 +74,23 @@
          
            
             <div class="form-floating mb-3 d-flex flex-row col-8">
-            <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
-            <label for="floatingInput">Correo electronico</label>
+            <input type="email" class="form-control" id="inEmail" placeholder="name@example.com">
+            <label for="inEmail">Correo electronico</label>
 
             </div>
 
                 
             <div class="form-floating mb-3 d-flex flex-row col-8">
-            <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
-            <label for="floatingPassword">Contraseña</label>
+            <input type="password" class="form-control" id="inClave" placeholder="Password">
+            <label for="inClave">Contraseña</label>
             </div>
 
 
             <div  id="btnsFormLogin" class="d-flex flex-row col-12 justify-content-center gap-3">
               
-            <button  name="btnForm" type="submit" class="btn btn-primary col-4" > <a href="./Perfil1/perfil1.php">
-              
-            Entrar</a></button>
+            <button name="btnForm" id="btnForm" type="submit" class="btn btn-primary col-4" > 
+            
+          </button>
                 <br>
                   <button name="btnFormCerrar" class="btn btn-secondary col-4" >Cerrar</button>
             </div>
